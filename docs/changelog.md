@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-11-30] · `9619ccf`
+
+
+### ✨ Adicionado
+
+- **holograms**: Item lines and line read-back in the public API (#156)
+
+---
+
 ## [2026-11-25] · `7974256`
 
 
