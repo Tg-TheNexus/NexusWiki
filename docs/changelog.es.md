@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `3052fa2`
+
+
+### ♻️ Modificado
+
+- **custommobs**: Rename white_death to lynx, boss scaling (#165)
+
+---
+
 ## [2026-12-03] · `b571a18`
 
 
