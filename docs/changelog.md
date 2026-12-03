@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `b571a18`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Suaranhav boss gate (#164)
+
+---
+
 ## [2026-12-03] · `3133e60`
 
 
