@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `3133e60`
+
+
+### ✨ Adicionado
+
+- **custommobs**: SeaBlessing rules (#163)
+
+---
+
 ## [2026-12-03] · `e7b1ba3`
 
 
