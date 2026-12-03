@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `c145651`
+
+
+### ✨ Añadido
+
+- **custommobs**: Lynx runtime from the handoff (spacing AI, interpolation, per-form locomotion) (#170)
+
+---
+
 ## [2026-12-03] · `826394a`
 
 
