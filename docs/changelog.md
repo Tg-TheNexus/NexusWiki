@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `e7b1ba3`
+
+
+### ⚡ Desempenho
+
+- **plugin**: Drop unused sqlite natives (#162)
+
+---
+
 ## [2026-12-02] · `03a10b0`
 
 
