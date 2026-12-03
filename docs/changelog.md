@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `da80a11`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Lynx strafe, dodge, turn-in-place and combos (#172)
+
+---
+
 ## [2026-12-03] · `95f6014`
 
 
