@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `826394a`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Kurogar, Yagunhammar and Isselene abilities (#169)
+
+---
+
 ## [2026-12-03] · `43bc62c`
 
 
