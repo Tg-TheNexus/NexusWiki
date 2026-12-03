@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-02] · `03a10b0`
+
+
+### 🔧 Manutenção
+
+- **deps**: Bump actions/upload-artifact from 4 to 7 (#158)
+
+---
+
 ## [2026-12-02] · `55ab98a`
 
 
