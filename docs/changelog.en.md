@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `43bc62c`
+
+
+### ✨ Added
+
+- **custommobs**: Ancient boss models, both forms (#168)
+
+---
+
 ## [2026-12-03] · `67a558c`
 
 
