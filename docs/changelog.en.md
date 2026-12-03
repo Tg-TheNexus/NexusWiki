@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `0d77857`
+
+
+### ✨ Added
+
+- **custommobs**: Retune Ancient models to the approved reference sheets (#173)
+
+---
+
 ## [2026-12-03] · `da80a11`
 
 
