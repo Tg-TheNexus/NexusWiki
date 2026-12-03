@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `7ecbc14`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Sea fisherman (#166)
+
+---
+
 ## [2026-12-03] · `3052fa2`
 
 
