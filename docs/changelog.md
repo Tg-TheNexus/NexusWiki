@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-02] · `ec13de9`
+
+
+### ✨ Adicionado
+
+- **essentials**: Beta_tester tag (#161)
+
+---
+
 ## [2026-11-30] · `9619ccf`
 
 
