@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `95f6014`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Lynx model v6.8 (52 bones, 20 animations) (#171)
+
+---
+
 ## [2026-12-03] · `c145651`
 
 
