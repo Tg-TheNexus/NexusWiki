@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-03] · `67a558c`
+
+
+### ✨ Added
+
+- **custommobs**: Twelve Ancient bosses (placeholder models) (#167)
+
+---
+
 ## [2026-12-03] · `7ecbc14`
 
 
