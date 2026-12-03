@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-02] · `55ab98a`
+
+
+### 🔧 Maintenance
+
+- **deps**: Bump the maven-minor group with 5 updates (#160)
+
+---
+
 ## [2026-12-02] · `ec13de9`
 
 
