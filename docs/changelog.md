@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `01f6be3`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Kagehel abilities (#177)
+
+---
+
 ## [2026-12-08] · `0353d86`
 
 
