@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `102c559`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Servaphos, Suaranhav, Tlaocel, Venubast, Kumokuruu details from reference sheets (#187)
+
+---
+
 ## [2026-12-08] · `3d694e7`
 
 
