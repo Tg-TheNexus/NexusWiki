@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `203783e`
+
+
+### ✨ Añadido
+
+- **custommobs**: A dimension per boss (/boss arena) (#176)
+
+---
+
 ## [2026-12-08] · `33acc85`
 
 
