@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `4c9cfce`
+
+
+### ✨ Añadido
+
+- **custommobs**: Suaranhav abilities (#182)
+
+---
+
 ## [2026-12-08] · `9a9cd26`
 
 
