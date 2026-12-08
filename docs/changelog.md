@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `368c1d8`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Dyaleon abilities (#174)
+
+---
+
 ## [2026-12-03] · `0d77857`
 
 
