@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `33acc85`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Kumokuruu abilities (#185)
+
+---
+
 ## [2026-12-08] · `6567a02`
 
 
