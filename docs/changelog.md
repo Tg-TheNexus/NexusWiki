@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `6567a02`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Venubast abilities (#184)
+
+---
+
 ## [2026-12-08] · `66a817f`
 
 
