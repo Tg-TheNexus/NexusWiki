@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `3d694e7`
+
+
+### ✨ Added
+
+- **custommobs**: Ancient sound hooks (#186)
+
+---
+
 ## [2026-12-08] · `e84eee4`
 
 
