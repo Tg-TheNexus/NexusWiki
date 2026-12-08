@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `9a9cd26`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Servaphos abilities (#180)
+
+---
+
 ## [2026-12-08] · `1650785`
 
 
