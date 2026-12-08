@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `03c83d1`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Dyaleon, Kurogar, Isselene, Citrakayu details from reference sheets (#178)
+
+---
+
 ## [2026-12-08] · `01f6be3`
 
 
