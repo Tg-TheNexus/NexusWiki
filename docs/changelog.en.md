@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `66a817f`
+
+
+### ✨ Added
+
+- **custommobs**: Tlaocel abilities (#183)
+
+---
+
 ## [2026-12-08] · `4c9cfce`
 
 
