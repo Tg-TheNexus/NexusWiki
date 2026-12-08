@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-08] · `e84eee4`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Yagunhammar, Kagehel, Karakmetis details from reference sheets (#181)
+
+---
+
 ## [2026-12-08] · `203783e`
 
 
