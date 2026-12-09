@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-09] · `8d06b79`
+
+
+### ✨ Añadido
+
+- **custommobs**: Rigs and scales for the sheet-textured Ancient models (#192)
+
+---
+
 ## [2026-12-09] · `c8d70b2`
 
 
