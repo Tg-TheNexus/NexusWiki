@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-09] · `d79671d`
+
+
+### 🐛 Corrigido
+
+- **custommobs**: Ancient rest pose, stone sword, /boss debugall (#193)
+
+---
+
 ## [2026-12-09] · `8d06b79`
 
 
