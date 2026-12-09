@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-09] · `5297bef`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Kurogar voxel model (#191)
+
+---
+
 ## [2026-12-08] · `102c559`
 
 
