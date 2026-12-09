@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-09] · `c8d70b2`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Dyaleon voxel-built rig drawn from the reference sheet (#190)
+
+---
+
 ## [2026-12-09] · `5297bef`
 
 
