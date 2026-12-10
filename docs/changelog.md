@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-10] · `55561e6`
+
+
+### 🐛 Corrigido
+
+- **custommobs**: Rigs for the regenerated Ancient hulls (#195)
+
+---
+
 ## [2026-12-10] · `ab4f84e`
 
 
