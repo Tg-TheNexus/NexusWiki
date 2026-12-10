@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-10] · `ab4f84e`
+
+
+### ✨ Adicionado
+
+- **custommobs**: Citrakayu rig from the clean sheet (#194)
+
+---
+
 ## [2026-12-09] · `d79671d`
 
 
