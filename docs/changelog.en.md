@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-10] · `cb00d99`
+
+
+### ✨ Added
+
+- **custommobs**: Interaction hitboxes for the whole boss model (#196)
+
+---
+
 ## [2026-12-10] · `865b1bd`
 
 
