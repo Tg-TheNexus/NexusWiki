@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-10] · `865b1bd`
+
+
+### ✨ Added
+
+- **web**: Deliver Angelic and Ember wings from the store
+
+---
+
 ## [2026-12-10] · `55561e6`
 
 
