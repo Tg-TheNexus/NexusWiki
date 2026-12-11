@@ -1,6 +1,6 @@
 # Energy Module
 
-> ⚠️ **Removed 2026-08-06.** This page previously described a Joule-based power grid
+> **Removed 2026-08-06.** This page previously described a Joule-based power grid
 > (`EnergyManager`, `EnergyRegistry`, generators/capacitors/cables) that was confirmed to be
 > **dead code** — pre-dating the NexusPrism/NexusATS split, with zero real callers left in the
 > codebase. No such system currently ships in NexusPrism. If you're building an energy

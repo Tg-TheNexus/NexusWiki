@@ -74,7 +74,7 @@ Returns empty string if the player is not in a Crystal Defense game.
 
 ## Player Stats
 
-⚠️ Item/machine/energy/research stat placeholders (blocks broken, machines placed, items
+Item/machine/energy/research stat placeholders (blocks broken, machines placed, items
 crafted, energy generated, research unlocked) were removed 2026-08-06 — the underlying
 `player_stats` table and the systems that would feed it were confirmed dead (no code ever
 persisted or fed those values; see `ECOSYSTEM.md`). Only generic player-level stats remain:

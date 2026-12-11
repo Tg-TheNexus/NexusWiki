@@ -1,6 +1,6 @@
 # Módulo Infinity Crafting
 
-> ⚠️ **Eliminado el 2026-08-06.** Este sistema fue confirmado como código muerto — nunca
+> **Eliminado el 2026-08-06.** Este sistema fue confirmado como código muerto — nunca
 > se implementó ningún `RecipeManager` ni cargador de recetas. Ver
 > `modules/infinity-crafting.md` (inglés) o `modules/infinity-crafting.pt.md` (portugués)
 > para la nota de eliminación completa.

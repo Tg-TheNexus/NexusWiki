@@ -2,7 +2,7 @@
 
 *Última atualização: 2026-03-22*
 
-> ⚠️ **Parcialmente desatualizado (sinalizado em 2026-08-06, ainda não reescrito por completo).**
+> **Parcialmente desatualizado (sinalizado em 2026-08-06, ainda não reescrito por completo).**
 > As seções `Mochilas`, `Redes de Energia`, `Registro de itens` e `ResearchManager` abaixo
 > descrevem uma API (`NexusPrismAPI.get().getService(...)`, `BackpackRegistry`,
 > `EnergyRegistry`, `ItemRegistry`) que foi **confirmada como nunca ter existido de fato no

@@ -74,7 +74,7 @@ Retorna string vazia se o jogador não estiver em um jogo de Crystal Defense.
 
 ## Estatísticas do Jogador
 
-⚠️ Placeholders de estatísticas de item/máquina/energia/pesquisa (blocos quebrados, máquinas
+Placeholders de estatísticas de item/máquina/energia/pesquisa (blocos quebrados, máquinas
 colocadas, itens criados, energia gerada, pesquisa desbloqueada) foram removidos em
 2026-08-06 — a tabela `player_stats` subjacente e os sistemas que a alimentariam foram
 confirmados como código morto (nenhum código jamais persistiu ou alimentou esses valores;

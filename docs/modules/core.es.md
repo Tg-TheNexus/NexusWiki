@@ -1,6 +1,6 @@
 # Módulo Core
 
-> ⚠️ **Traducción desactualizada (marcada 2026-08-06).** La versión en inglés de esta página
+> **Traducción desactualizada (marcada 2026-08-06).** La versión en inglés de esta página
 > fue reescrita: el registro de ítems, mochilas, energía e investigación fueron eliminados
 > (código muerto) y ahora pertenecen a NexusATS. Esta traducción aún describe el sistema
 > antiguo — revisar `modules/core.md` (inglés) o `modules/core.pt.md` (portugués).

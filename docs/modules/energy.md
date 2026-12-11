@@ -1,6 +1,6 @@
 # Módulo Energy
 
-> ⚠️ **Removido em 2026-08-06.** Esta página descrevia anteriormente uma rede de energia
+> **Removido em 2026-08-06.** Esta página descrevia anteriormente uma rede de energia
 > baseada em Joules (`EnergyManager`, `EnergyRegistry`, geradores/capacitores/cabos) que foi
 > confirmada como **código morto** — anterior à separação NexusPrism/NexusATS, sem nenhum
 > chamador real restante no código. Nenhum sistema desses existe atualmente no NexusPrism. Se

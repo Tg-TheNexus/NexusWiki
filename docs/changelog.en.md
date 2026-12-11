@@ -1019,7 +1019,7 @@
 ## [2026-11-06] · `6ee6432`
 
 
-### 📚 Documentation
+### Documentation
 
 - **web**: Drop PayPal from the payment provider comments
 
@@ -1028,11 +1028,11 @@
 ## [2026-11-06] · `bd279f9`
 
 
-### ✨ Added
+### Added
 
 - **twitch**: Renew the IRC bot token automatically
 
-### ♻️ Changed
+### Changed
 
 - **web**: Remove the unused payment webhook secret
 
@@ -1041,7 +1041,7 @@
 ## [2026-10-26] · `8908fd9`
 
 
-### ✨ Added
+### Added
 
 - **web**: Wiki export up to 5000 entries with its own timeout (#85)
 
@@ -1050,11 +1050,11 @@
 ## [2026-10-26] · `7ccc3ab`
 
 
-### ✨ Added
+### Added
 
 - **web**: WikiProvider hook and WikiExportService publish items to nexus-gateway (#83)
 
-### 🐛 Fixed
+### Fixed
 
 - **core**: Do not crash on config files the jar no longer ships (#84)
 - **ci**: Stage the changelog files the wiki actually has (#86)
@@ -1062,38 +1062,38 @@
 ## [2026-10-25] · `d60ea69`
 
 
-### 💥 Breaking Changes
+### Breaking Changes
 
 - **delivery**: Talk to nexus-gateway over signed HTTPS instead of the database (#81)
 
-### ✨ Added
+### Added
 
 - **custommobs**: White Death JSON-model boss, shadow daggers, Lynx model overhaul (#82)
 
 ## [2026-10-22] · `8e17bf3`
 
 
-### ✨ Added
+### Added
 
 - **chat**: Mention Discord members with @name from Minecraft chat (#77)
 - **discord**: Webhook-only player chat, delivery per kind, Lynx persona (#78)
 - **security**: Show the account names in the Alt-Detector alert (#80)
 
-### 🐛 Fixed
+### Fixed
 
 - **discord**: The Lynx persona matches the real account name Lynx_AI (#79)
 
 ## [2026-10-17] · `f9036a5`
 
 
-### ✨ Added
+### Added
 
 - **api**: PluginLang helper for companion plugins (#76)
 
 ## [2026-10-16] · `ce559c9`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump the maven-minor group with 2 updates (#75)
 
@@ -1102,7 +1102,7 @@
 ## [2026-10-16] · `8c2d4d4`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump actions/setup-python from 5 to 7 (#73)
 
@@ -1111,7 +1111,7 @@
 ## [2026-10-16] · `fbf3dd0`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump softprops/action-gh-release from 2 to 3 (#72)
 
@@ -1120,7 +1120,7 @@
 ## [2026-10-16] · `039ff07`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Dependabot leaves the Paper API version to a deliberate migration (#70)
 
@@ -1129,11 +1129,11 @@
 ## [2026-10-16] · `b11abcc`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Serialize the wiki changelog runs and rebase before pushing (#68)
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump actions/setup-java from 4 to 5 (#44)
 
@@ -1142,7 +1142,7 @@
 ## [2026-10-16] · `0e9dad2`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump actions/checkout from 4 to 7 (#61)
 
@@ -1151,7 +1151,7 @@
 ## [2026-10-16] · `0cdf25e`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Minor bumps, HikariCP 7, JUnit 6 (#65)
 
@@ -1160,7 +1160,7 @@
 ## [2026-10-16] · `4a62e51`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Skip the Discord notices when the webhook secret is empty (Dependabot runs) (#64)
 
@@ -1169,7 +1169,7 @@
 ## [2026-10-16] · `2acbad9`
 
 
-### 📚 Documentation
+### Documentation
 
 - Session summary reflects the follow-up fixes (#62)
 
@@ -1178,7 +1178,7 @@
 ## [2026-10-16] · `447b0d4`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Keep dependabot away from log4j (provided by the server) (#60)
 
@@ -1187,7 +1187,7 @@
 ## [2026-10-16] · `04b94fb`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **auth**: Prune old name and IP records and uncollected notifications in UUIDConflictResolver (#59)
 
@@ -1196,7 +1196,7 @@
 ## [2026-10-16] · `396a934`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **auth**: Validate names before the Mojang lookup, shorten demotions, log close errors (#58)
 
@@ -1205,7 +1205,7 @@
 ## [2026-10-16] · `44787b3`
 
 
-### 📚 Documentation
+### Documentation
 
 - Session summary 2026-10-16 (#57)
 
@@ -1214,7 +1214,7 @@
 ## [2026-10-16] · `96d8c8c`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **auth**: Mask passwords in logs, BCrypt off the main thread, pre-auth restrictions, per-address lockouts, IP whitelist actually enforced (#55)
 
@@ -1223,7 +1223,7 @@
 ## [2026-10-16] · `d066a4d`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **auth**: Bind persistent sessions to the IP and review the identity settings at startup (#54)
 
@@ -1232,7 +1232,7 @@
 ## [2026-10-16] · `e1085d5`
 
 
-### ✨ Added
+### Added
 
 - **security**: Trusted test accounts skip the CAPTCHA by name and IP (#53)
 
@@ -1241,7 +1241,7 @@
 ## [2026-10-14] · `fefe853`
 
 
-### ✨ Added
+### Added
 
 - **supporters**: Supporter-pass SKU and the nxsupporter command (#52)
 
@@ -1250,7 +1250,7 @@
 ## [2026-10-14] · `64bc66f`
 
 
-### ✨ Added
+### Added
 
 - **store**: Cosmetic-only default sku-map and supporter titles (#51)
 
@@ -1259,7 +1259,7 @@
 ## [2026-10-14] · `41a480b`
 
 
-### 📚 Documentation
+### Documentation
 
 - How to turn the delivery bridge on in a server (#50)
 
@@ -1268,7 +1268,7 @@
 ## [2026-10-14] · `abfc6dc`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **delivery**: Bind timestamptz values when marking an order delivered (#49)
 
@@ -1277,7 +1277,7 @@
 ## [2026-10-14] · `222e5f3`
 
 
-### ✨ Added
+### Added
 
 - **delivery**: Bridge database from key_configs, fix item keys, unmapped skus and mark-delivered path (#48)
 
@@ -1286,11 +1286,11 @@
 ## [2026-10-14] · `2aa89fa`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **web**: Unify the lynx address and move the webhook secret to key_configs
 
-### 🔧 Maintenance
+### Maintenance
 
 - Rename GitHub org to Tg-TheNexus
 - Rename org to Tg-TheNexus and unify lynx and webhook config keys (#47)
@@ -1298,7 +1298,7 @@
 ## [2026-10-03] · `780b8af`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **config**: Point defaults at the nexusheim.com hosts
 
@@ -1307,7 +1307,7 @@
 ## [2026-09-28] · `c392ae4`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Drop dev branch trigger, NexusPrism doesn't use one
 
@@ -1316,7 +1316,7 @@
 ## [2026-09-28] · `3b2579e`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Don't fail the whole build when artifact upload hits storage quota
 
@@ -1325,7 +1325,7 @@
 ## [2026-09-28] · `60616b0`
 
 
-### 📚 Documentation
+### Documentation
 
 - **changelog**: Note the link/linkstreamer split
 
@@ -1334,7 +1334,7 @@
 ## [2026-09-28] · `2d9c95d`
 
 
-### ✨ Added
+### Added
 
 - **twitch**: Split /twitch link into /twitch link and /twitch linkstreamer
 
@@ -1343,7 +1343,7 @@
 ## [2026-09-27] · `18cd012`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **events,quests**: Raise Groq max_tokens for gpt-oss-120b's reasoning overhead
 
@@ -1352,7 +1352,7 @@
 ## [2026-09-27] · `037e895`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **events,quests**: Groq/compound-mini was also removed from Groq's catalog
 
@@ -1361,7 +1361,7 @@
 ## [2026-09-26] · `4b18be4`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **events,quests**: Replace deprecated Groq model in BossTitle/DailyQuests
 
@@ -1370,7 +1370,7 @@
 ## [2026-09-23] · `17c3478`
 
 
-### ✨ Added
+### Added
 
 - **economy**: Publish vanilla sell-prices to shared DB for nexus-bot's /market
 
@@ -1379,7 +1379,7 @@
 ## [2026-08-09] · `632d673`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump postgresql JDBC driver 42.7.11 -> 42.7.12
 
@@ -1388,12 +1388,12 @@
 ## [2026-08-09] · `9f261ed`
 
 
-### ✨ Added
+### Added
 
 - **economy**: Add polling-based currency bridge
 - **discord**: Mirror account links to nexus-bot
 
-### 🐛 Fixed
+### Fixed
 
 - **config**: Remove dangling structures/research entries
 
@@ -1402,19 +1402,19 @@
 ## [2026-08-06] · `ab72213`
 
 
-### ✨ Added
+### Added
 
 - **events**: Externalize hardcoded gameplay balance to config
 
-### 🐛 Fixed
+### Fixed
 
 - **security**: Scrub real IP/username from javadoc example, remove hardcoded nexus-bot fallback URL
 
-### ♻️ Changed
+### Changed
 
 - **core**: Remove confirmed-dead item/machine/energy/research domain
 
-### 📚 Documentation
+### Documentation
 
 - Update reference docs to match current module/API surface
 
@@ -1423,14 +1423,14 @@
 ## [2026-07-11] · `36e78ff`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **waila**: Extract formatSnakeName for EntityType string, fix compile error
 
 ## [2026-07-10] · `0d08f3e`
 
 
-### ✨ Added
+### Added
 
 - **waila**: Entity detection and rarity-based coloring
 
@@ -1439,38 +1439,38 @@
 ## [2026-07-09] · `0283136`
 
 
-### ✨ Added
+### Added
 
 - **mmo**: Add NexusATS hook surface (T1 wired, T2/T3 stubs)
 
-### 🐛 Fixed
+### Fixed
 
 - **lang**: Remove duplicate YAML keys in en_US and pt_BR
 
 ## [2026-07-06] · `32d26d9`
 
 
-### ✨ Added
+### Added
 
 - **discord**: Group bulk delete notifications with 1s debounce
 - **discord**: Bidirectional mention resolution — @@ MC→Discord, # Discord→MC
 
-### 🐛 Fixed
+### Fixed
 
 - **discord**: Webhook takes priority for player messages, JDA for system messages — prevents duplicate posts
 - **discord**: Load all guild members on ready + fix mention actionbar
 - **mmo**: Restore MmoListener deleted by mistake in slimefun extraction
 
-### ♻️ Changed
+### Changed
 
 - **discord**: Delete dead DiscordChatListener, remove misleading chat.webhookUrl comment
 - **discord**: Remove legacy @PlayerName→Discord mention resolution
 
-### 📚 Documentation
+### Documentation
 
 - **discord**: Clarify default channel needs JDA id for Discord→MC relay
 
-### 🔧 Maintenance
+### Maintenance
 
 - **config**: Remove dead sections, fix module list
 - **discord**: Remove dead chat-webhook key from key_configs.yml
@@ -1480,7 +1480,7 @@
 ## [2026-07-03] · `ef78584`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **ci**: Remove validate_items step moved to NexusATS
 
@@ -1489,7 +1489,7 @@
 ## [2026-07-03] · `2786877`
 
 
-### ♻️ Changed
+### Changed
 
 - **events**: Rename Sacrifice Arc to The Convergence across all lang files and code
 
@@ -1498,7 +1498,7 @@
 ## [2026-06-19] · `d04c992`
 
 
-### ✨ Added
+### Added
 
 - **integration**: Add NexusATS hook surface for machine block and Waila wiring
 
@@ -1507,43 +1507,43 @@
 ## [2026-06-19] · `06bfe20`
 
 
-### ✨ Added
+### Added
 
 - **waila**: Add vanilla block recognition
 
-### 🐛 Fixed
+### Fixed
 
 - **startup**: Reduce log verbosity and fix duplicate prefix and color leaks
 - **twitch**: Stop reconnecting after 3 consecutive IRC failures
 
-### ♻️ Changed
+### Changed
 
 - **slimefun**: Extract machines, energy, items, ae to future NexusItems plugin
 
 ## [2026-06-17] · `ce58736`
 
 
-### ✨ Added
+### Added
 
 - **machines**: Add YAML-driven multiblock machine system
 
-### 🐛 Fixed
+### Fixed
 
 - **items**: Rename bare alloy items to _INGOT suffix and remove PAPER placeholders
 
 ## [2026-06-16] · `cfd4b44`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **recipes**: Shapeless ENHANCED_CRAFTING ingredients parsed as section not string list
 
-### ♻️ Changed
+### Changed
 
 - **machines**: Replace Enhanced Crafting Table machine block with Slimefun-style multiblock
 - **machines**: Rewrite Enhanced Crafting Table to true Slimefun-style multiblock
 
-### 🔧 Maintenance
+### Maintenance
 
 - **items**: Replace nexus:COPPER_INGOT with vanilla COPPER_INGOT
 - **items**: Fix categorization — rename raw ores, remove vanilla duplicates, fix alloy/plate matching
@@ -1552,23 +1552,23 @@
 ## [2026-06-15] · `dd8cee0`
 
 
-### ✨ Added
+### Added
 
 - **machines**: Add Enhanced Crafting Table machine and recipe system
 
-### 🐛 Fixed
+### Fixed
 
 - **machines**: Resolve MachineCatalog ENHANCED_CRAFTING_TABLE item-entry warning
 - **machines**: Fix ENHANCED_CRAFTING_TABLE MachineCatalog warning
 
-### ♻️ Changed
+### Changed
 
 - **recipes**: Migrate all plugin crafting recipes to Enhanced Crafting Table
 
 ## [2026-06-14] · `f52e15d`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **machines**: Resolve 3 MachineCatalog cross-layer warnings
 - **machines**: Remove duplicate HOLOGRAM_PROJECTOR stub from basic_machines.yml
@@ -1578,11 +1578,11 @@
 ## [2026-06-14] · `a434364`
 
 
-### ✨ Added
+### Added
 
 - **crafting**: Add recipes for 37 previously uncraftable items
 
-### 🐛 Fixed
+### Fixed
 
 - **items**: Move SINGULARITY_CONSTRUCTOR to nexus_machines.yml; add machine def + singularity recipes
 
@@ -1591,15 +1591,15 @@
 ## [2026-06-14] · `76b04ab`
 
 
-### ✨ Added
+### Added
 
 - **crafting**: Add infinity recipe chain in Infinity Table
 
-### 🐛 Fixed
+### Fixed
 
 - **events**: Register missing 6 challenge bosses in DEFAULT_BOSS_FILES
 
-### ♻️ Changed
+### Changed
 
 - **crafting**: Migrate infinity gear to Infinity Table; fix INFINITY_APPLE
 
@@ -1608,22 +1608,22 @@
 ## [2026-06-14] · `8b862fc`
 
 
-### ✨ Added
+### Added
 
 - **items/tinkers**: Add TINKERS category, migrate 137 CAST items, fix INGOT_FORMER to MACHINE
 - **tools,ci**: Add validate_items.py (CMD conflicts + category rules) and wire into CI
 
-### 🐛 Fixed
+### Fixed
 
 - **mmo**: Guard null customName() before ConcurrentHashMap.putIfAbsent in MobHealthDisplay
 
-### ♻️ Changed
+### Changed
 
 - **lang**: Rename security.world-cleaner lang keys and sync lang files
 - **events/challenge**: Add display CMDs to boss YAMLs, update ChallengeBoss classes
 - **items/cobblestone**: Replace 5-tier COMPRESSED_COBBLESTONE with 8 explicit items (x9..x43M), remove COBBLE_1-5 duplicates and stale machine GUIs
 
-### 🔧 Maintenance
+### Maintenance
 
 - **tools**: Remove stale rp_prompts artifacts, allow tools/*.py in gitignore
 - **items**: Assign missing CMDs to ITEM_BAND and NETWORK_POWER_DISPLAY variants in gear.yml
@@ -1631,12 +1631,12 @@
 ## [2026-06-09] · `ca942b3`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **events**: Rename challenge_bosses JAR resource dir (was anime_bosses)
 - **energy,ae**: Consumer bridge + ME terminal insert feedback
 
-### ♻️ Changed
+### Changed
 
 - **lang**: Migrate hardcoded messages to lang keys (batch 1)
 - **lang**: Migrate nexusprism-plugin hardcoded strings to lang keys
@@ -1648,12 +1648,12 @@
 ## [2026-06-08] · `d1b12d2`
 
 
-### ✨ Added
+### Added
 
 - **items,ae**: Hammer tiers, AE2 byte capacity, ME persistence fix
 - **vfx,mmo,crates**: VFXUtil, mob health nameplates, ability VFX, crate VFX
 
-### 🐛 Fixed
+### Fixed
 
 - **machines**: Exempt energy infrastructure from catalog GUI-layer check
 - **ae,gui,energy**: AE status lang keys, colorize GUI lore, creative gen buffer
@@ -1661,13 +1661,13 @@
 - **ae**: Controller provides 8 base channels so cable-less networks work
 - **mmo**: Fix action bar conflict between HUD and XP notification
 
-### ♻️ Changed
+### Changed
 
 - **display**: Centralize action bar through ActionBarManager
 - **events**: Rename anime package and classes to challenge
 - **events**: Finish anime→challenge rename across docs, lang, and resources
 
-### 🔧 Maintenance
+### Maintenance
 
 - **cleanup**: Delete archived copies and remove stale CUT banners
 - **cleanup**: Remove remaining stale CUT banners and update example/crates
@@ -1675,7 +1675,7 @@
 ## [2026-06-07] · `c2888ce`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **machines**: Skip template/fields keys in loader; drop obsolete generated items file
 - **items**: Propagate placeable via templates + prune duplicate generated machine items
@@ -1685,7 +1685,7 @@
 ## [2026-06-06] · `e7a40f7`
 
 
-### ✨ Added
+### Added
 
 - **api**: Rebuild item/machine/recipe API surface
 - **core**: PDC-backed MachineManager + item registry/resolvers
@@ -1698,46 +1698,46 @@
 - **energy**: Infinite CREATIVE_CAPACITOR + only tick engine-handled blocks
 - **energy**: Bridge engine generators into cable network + export-mode toggle
 
-### 🐛 Fixed
+### Fixed
 
 - **machines**: Rename CRUSHER gui key to ORE_CRUSHER; dedup CREATIVE_CAPACITOR
 - **items**: Merge stray CREATIVE_GENERATOR_BLOCK into CREATIVE_GENERATOR
 
-### ♻️ Changed
+### Changed
 
 - **energy,mmo,systems,items**: Rewire consumers to new item/machine API
 - **machines**: Merge generated items into machine_blocks + subtype-aware GUIs
 
-### 📚 Documentation
+### Documentation
 
 - **recipes**: Document hardcoded RecipeLoader to YAML migration gaps
 - **recipes**: Mark ME/storage-cell/backpack recipes as migrated
 
-### 🔧 Maintenance
+### Maintenance
 
 - Updated gitignore
 
 ## [2026-06-04] · `6256f98`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **machines,items**: Archive item/machine/ME Java (no delete) + stub consumers
 
 ## [2026-06-03] · `7213cc6`
 
 
-### ✨ Added
+### Added
 
 - **waila**: Live machine stats in HUD via shared engine (Bug 5)
 
-### 🐛 Fixed
+### Fixed
 
 - **machines**: Break drops custom machine item, not the vanilla block
 - **machines**: Persist placements so machines survive restart (Bug 3)
 - **machines**: Single shared engine ticks all machines (Bug 4)
 
-### ♻️ Changed
+### Changed
 
 - **machines**: Typed MachineContext + split listeners (Section 10 rewrite)
 
@@ -1746,26 +1746,26 @@
 ## [2026-06-03] · `6d5654a`
 
 
-### ✨ Added
+### Added
 
 - **events**: Per-Challenger Groq title on boss spawn
 - **vip**: Align in-game VIP kits with webstore tiers + wire delivery
 - **ae**: ME networks now actually require energy
 - **items**: Add TOOLS item category + SubCategoryMatcher updates
 
-### 🐛 Fixed
+### Fixed
 
 - **ae**: ME system non-functional — uppercase block IDs + non-functional materials
 - **data**: Consolidate QUANTUM_STORAGE_CELL id + fix TOME_OF_ENLIGHTENMENT + boss msg
 
-### 🔧 Maintenance
+### Maintenance
 
 - **lang**: Rename Sacrifice Arc -> Challenge Arc, Anime Boss -> Challenger from Beyond
 
 ## [2026-06-02] · `3ac9c37`
 
 
-### ✨ Added
+### Added
 
 - **twitch**: In-game visual feedback for sub/cheer/raid events
 - **machines**: MachineComponent registry for per-machine-ID behavior override
@@ -1775,13 +1775,13 @@
 - **mmo**: Capture-mode keybinding — press a key to bind an ability
 - **events**: Actually grant MMO bonuses on Sacrifice reward
 
-### 🐛 Fixed
+### Fixed
 
 - **items**: Remove duplicate ME_NETWORK_ACCESS_TERMINAL definition
 - **advancements**: 1.21 datapack folder rename + version-aware extraction
 - **gui**: StatsGUI/KeyBindGUI crashes, questnpc UX, command-center guide prefix
 
-### 🔧 Maintenance
+### Maintenance
 
 - Gitignore /inspirations reference plugin folder
 
@@ -1790,18 +1790,18 @@
 ## [2026-06-02] · `d2ba3e7`
 
 
-### ✨ Added
+### Added
 
 - **discord**: Role bonus combat system
 - ConfigMigrator auto-merge + MySQL migration command (Phase 3)
 - **mmo**: AuraSkills-inspired GUI redesign + attack cooldown HUD
 - **essentials**: Staff vanish + playtime milestone rewards
 
-### 🐛 Fixed
+### Fixed
 
 - ME CMD conflicts, missing NETWORK_CAPACITOR items, recipe IDs, keybind executor, circuits.yml
 
-### ♻️ Changed
+### Changed
 
 - **ae**: Redesign ME Terminal/Drive GUIs + fix critical bugs
 
@@ -1810,14 +1810,14 @@
 ## [2026-06-02] · `19ac7e8`
 
 
-### 🐛 Fixed
+### Fixed
 
 - Jobs NPE + leave UX, ME items, keybind command, command center args
 
 ## [2026-06-01] · `f0cc6ca`
 
 
-### ✨ Added
+### Added
 
 - **mmo**: Per-item weapon damage system with projectile tracking
 - **advancements**: Custom advancement system via datapack + plugin triggers
@@ -1827,17 +1827,17 @@
 ## [2026-06-01] · `b86702c`
 
 
-### ✨ Added
+### Added
 
 - **quests**: Add quest system, NPC givers, command center GUI, and keybind expansion
 - **discord**: Discord bot and integration updates
 - **energy**: Add creative generator component
 
-### ♻️ Changed
+### Changed
 
 - **core**: Migrate plugin resources to data/ subfolder
 
-### 🔧 Maintenance
+### Maintenance
 
 - Module-wide GUI, MMO, economy, and misc improvements
 - Remove stale junk files, update gitignore, and update CHANGELOG
@@ -1847,7 +1847,7 @@
 ## [2026-05-29] · `1985014`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Force PT-BR in Groq prompt, strip surrounding quotes from response
 
@@ -1856,7 +1856,7 @@
 ## [2026-05-29] · `7fcaa1d`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: AI message in Portuguese, move to content above embed with Discord heading format
 
@@ -1865,7 +1865,7 @@
 ## [2026-05-29] · `3d42824`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **discord**: Messages.yml saved to wrong path, causing all keys to return [Missing message]
 
@@ -1874,7 +1874,7 @@
 ## [2026-05-29] · `8709b16`
 
 
-### ✨ Added
+### Added
 
 - **ci**: AI-generated message via Groq on Discord build notifications
 
@@ -1883,7 +1883,7 @@
 ## [2026-05-29] · `8ba64aa`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **ci**: Random robot avatar per build on Discord notifications
 
@@ -1892,7 +1892,7 @@
 ## [2026-05-29] · `6b528c3`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Run tests in CI, remove redundant build workflow, group changelog by commit type
 
@@ -1901,7 +1901,7 @@
 ## [2026-05-28] · `b3be732`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **machines-gui**: Extract machines-gui.yml to data folder on startup
 
@@ -1910,7 +1910,7 @@
 ## [2026-05-28] · `329fd92`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **gui**: Guide navigation, recipe layout, pagination range
 
@@ -1919,17 +1919,17 @@
 ## [2026-05-28] · `ec4b039`
 
 
-### ✨ Added
+### Added
 
 - **api**: Expose placeable/multiblock fields, add VariantDefinition, fix machine type ref
 - **machines**: Add tiers auto-expansion and processing-subtype to machine loader
 - **plugin**: Phase 7 — multiblock bridge, DataDriven loader updates, recipe ID renames
 
-### 🐛 Fixed
+### Fixed
 
 - **plugin**: Give command shows display names, break-message toggle, API impl logging
 
-### 🔧 Maintenance
+### Maintenance
 
 - **items**: Phase 6 — mass _BLOCK rename, native machine cleanup, variant-defaults
 - **plugin**: Lang/config updates — multiblock messages, break-message toggle, economy defaults
@@ -1939,24 +1939,24 @@
 ## [2026-05-23] · `5cc6c1c`
 
 
-### ✨ Added
+### Added
 
 - **tab**: Add /nexus scoreboard toggle per-player command
 
 ## [2026-05-22] · `70a3df5`
 
 
-### ✨ Added
+### Added
 
 - **guide**: Phase 4 complete — bulk recategorize 404 items + delete 10 corrupted IDs
 - **machines**: Add processing-subtype field to MachineDefinition
 
-### 🐛 Fixed
+### Fixed
 
 - **gui**: Recipe layout disorder + raw color code in title
 - **guide**: Expand category slots to 28 and add pagination
 
-### 🔧 Maintenance
+### Maintenance
 
 - **items**: Delete 31 legacy SV_* and camelCase slime duplicates
 - **guide**: Delete 4 legacy Slimefun stub items + add 15 missing category icons
@@ -1966,20 +1966,20 @@
 ## [2026-05-22] · `3ceeabf`
 
 
-### ✨ Added
+### Added
 
 - **gui**: Add type-specific machine GUIs and wire dispatch
 
-### 🐛 Fixed
+### Fixed
 
 - **gui**: Prevent item theft from skill/trait GUIs via open→register order
 
-### ♻️ Changed
+### Changed
 
 - **items**: Rename wrench + infinity_crafting_* IDs to uppercase
 - **items**: Propagate nexus_crafting_node → NEXUS_CRAFTING_NODE rename
 
-### 🔧 Maintenance
+### Maintenance
 
 - **items**: Delete 85 legacy/duplicate YAML items (Phase 1)
 - **items**: Rename nexus_crafting_node_block → NEXUS_CRAFTING_NODE_BLOCK
@@ -1989,7 +1989,7 @@
 ## [2026-05-22] · `4172dec`
 
 
-### ✨ Added
+### Added
 
 - **modules**: Per-module enable/disable toggles via config.yml and GUI
 
@@ -1998,7 +1998,7 @@
 ## [2026-05-21] · `208b215`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Pass GH_PAT as token input to action-gh-release
 
@@ -2007,7 +2007,7 @@
 ## [2026-05-21] · `a43cc50`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Use GH_PAT for release creation (GITHUB_TOKEN has no org write access)
 
@@ -2016,7 +2016,7 @@
 ## [2026-05-21] · `69ac4f3`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Pass changelog through env var to avoid bash syntax errors
 
@@ -2025,7 +2025,7 @@
 ## [2026-05-21] · `cf363dd`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **ci**: Fix 403 push, bad action versions, and wrong branch triggers
 
@@ -2034,7 +2034,7 @@
 ## [2026-05-21] · `e488545`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Removed BOM on the start of file
 
@@ -2043,18 +2043,18 @@
 ## [2026-05-21] · `2f25103`
 
 
-### ✨ Added
+### Added
 
 - **plugin**: Phase 2 NexusLynxReporter — push heartbeat/logs/config to Railway
 - **reporter**: REDACT filter + configurable log/alert levels
 - **anti-dupe**: Block-break dupe prevention across rng/mmo/traits
 
-### 🐛 Fixed
+### Fixed
 
 - **reporter**: Extend REDACT filter to cover JDBC connection URLs
 - **discord**: Translate server status messages to Portuguese
 
-### ♻️ Changed
+### Changed
 
 - **config**: Centralize all secrets in key_configs.yml
 - **reporter**: Remove per-key filter from pushConfig — key_configs.yml is the only skipped file
@@ -2065,7 +2065,7 @@
 ## [2026-05-14] · `bab3917`
 
 
-### ✨ Added
+### Added
 
 - **i18n**: Wire LanguageManager into security, protections, clans modules
 - **i18n**: Wire LanguageManager into MachineManager, SilkSpawners, Twitch; add all new lang keys to 4 locales
@@ -2074,7 +2074,7 @@
 ## [2026-05-13] · `3cfce4c`
 
 
-### ✨ Added
+### Added
 
 - **i18n**: Wire TagGUI/RtpWorldGUI to LanguageManager + add LanguageSelectGUI
 
@@ -2083,7 +2083,7 @@
 ## [2026-05-13] · `2201b42`
 
 
-### 📚 Documentation
+### Documentation
 
 - **config**: Annotate key_configs.yml with source env var for each key
 
@@ -2092,7 +2092,7 @@
 ## [2026-05-13] · `191f461`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump actions/upload-artifact from 4 to 7
 - Migrate org references from O-Tiger to Tg-TheNexus
@@ -2100,7 +2100,7 @@
 ## [2026-05-02] · `ba0ebd5`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump org.postgresql:postgresql
 
@@ -2109,65 +2109,65 @@
 ## [2026-05-13] · `820739c`
 
 
-### ✨ Added
+### Added
 
 - **logger**: Colorize module tags by prefix
 
-### 🐛 Fixed
+### Fixed
 
 - **deps**: Upgrade ProtocolLib 5.1.0 → 5.4.0 (net.dmulloy2 Maven Central)
 - **config**: Wire all key_configs.yml fields to module configs
 - **machines**: Implement MachineEngine stale TODOs
 - **integrations**: Remove unused Plugin field, log LuckPerms errors
 
-### 📚 Documentation
+### Documentation
 
 - Update README, CONTRIBUTING, CREDITS, ECOSYSTEM
 - Add ATTACKS.md, NEXUSPRISM_REFERENCE.md, system-wiring.html
 
-### 🔧 Maintenance
+### Maintenance
 
 - Simplify startup log, remove ProGuard, reduce Dependabot noise
 - **deps**: Bump actions/upload-artifact from 4 to 7
 - Added Staff warning on medium risk Pr's
 
-### 🔧 Maintenance
+### Maintenance
 
 - **dependabot**: Risk classification + auto-close low-risk PRs
 
 ## [2026-05-12] · `13f15da`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Stripped BOM character
 
 ## [2026-05-11] · `bcdd189`
 
 
-### ✨ Added
+### Added
 
 - **events**: Add 6 anime bosses, rename isekai→anime, AddonLoader, BOM fix
 
-### 🐛 Fixed
+### Fixed
 
 - **tools**: Classify all 2696 items — expand CMD_MODULES, add MAGICAL/SEED/MOB category styles; regenerate all prompt batches
 
 ## [2026-04-29] · `bbac1d1`
 
 
-### 📚 Documentation
+### Documentation
 
 - Update CONFIGURATIONS — key_configs.yml section, blacklist section, nexus-lynx/nexus-bot keys
 
 ## [2026-04-28] · `40babb7`
 
 
-### ✨ Added
+### Added
 
 - **security**: Auth blacklist + KeyConfig central credentials file
 
-### 🐛 Fixed
+### Fixed
 
 - **chat**: Extract finalReason for lambda capture in MuteCommand
 
@@ -2176,7 +2176,7 @@
 ## [2026-05-02] · `ba0ebd5`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **deps**: Bump org.postgresql:postgresql
 
@@ -2185,7 +2185,7 @@
 ## [2026-05-13] · `820739c`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Added Staff warning on medium risk Pr's
 
@@ -2194,7 +2194,7 @@
 ## [2026-05-13] · `9479dbc`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **dependabot**: Risk classification + auto-close low-risk PRs
 
@@ -2203,7 +2203,7 @@
 ## [2026-05-13] · `f22c9c1`
 
 
-### 📚 Documentation
+### Documentation
 
 - Add ATTACKS.md, NEXUSPRISM_REFERENCE.md, system-wiring.html
 
@@ -2212,13 +2212,13 @@
 ## [2026-05-13] · `f5aa66a`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **config**: Wire all key_configs.yml fields to module configs
 - **machines**: Implement MachineEngine stale TODOs
 - **integrations**: Remove unused Plugin field, log LuckPerms errors
 
-### 📚 Documentation
+### Documentation
 
 - Update README, CONTRIBUTING, CREDITS, ECOSYSTEM
 
@@ -2227,7 +2227,7 @@
 ## [2026-05-13] · `552aa62`
 
 
-### ✨ Added
+### Added
 
 - **logger**: Colorize module tags by prefix
 
@@ -2236,7 +2236,7 @@
 ## [2026-05-13] · `c5966c3`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **deps**: Upgrade ProtocolLib 5.1.0 → 5.4.0 (net.dmulloy2 Maven Central)
 
@@ -2245,7 +2245,7 @@
 ## [2026-05-13] · `74b3432`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Simplify startup log, remove ProGuard, reduce Dependabot noise
 
@@ -2254,7 +2254,7 @@
 ## [2026-05-12] · `13f15da`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Stripped BOM character
 
@@ -2263,7 +2263,7 @@
 ## [2026-05-11] · `bcdd189`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **tools**: Classify all 2696 items — expand CMD_MODULES, add MAGICAL/SEED/MOB category styles; regenerate all prompt batches
 
@@ -2272,7 +2272,7 @@
 ## [2026-05-11] · `7ac6735`
 
 
-### ✨ Added
+### Added
 
 - **events**: Add 6 anime bosses, rename isekai→anime, AddonLoader, BOM fix
 
@@ -2281,18 +2281,18 @@
 ## [2026-04-29] · `bbac1d1`
 
 
-### 📚 Documentation
+### Documentation
 
 - Update CONFIGURATIONS — key_configs.yml section, blacklist section, nexus-lynx/nexus-bot keys
 
 ## [2026-04-28] · `40babb7`
 
 
-### ✨ Added
+### Added
 
 - **security**: Auth blacklist + KeyConfig central credentials file
 
-### 🐛 Fixed
+### Fixed
 
 - **chat**: Extract finalReason for lambda capture in MuteCommand
 
@@ -2301,11 +2301,11 @@
 ## [2026-04-26] · `792efb0`
 
 
-### ✨ Added
+### Added
 
 - **discord**: Forward moderation events to nexus-bot /api/moderation via HTTP
 
-### 🔧 Maintenance
+### Maintenance
 
 - Add .rtk/ to gitignore
 
@@ -2314,7 +2314,7 @@
 ## [2026-04-22] · `3782900`
 
 
-### ✨ Added
+### Added
 
 - **web**: Replace inbound HTTP receiver with outbound polling
 
@@ -2323,7 +2323,7 @@
 ## [2026-04-22] · `762a968`
 
 
-### 📚 Documentation
+### Documentation
 
 - Fix auth config path, add channels.yml section, expand checklist
 
@@ -2332,7 +2332,7 @@
 ## [2026-04-21] · `984477f`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Add commented security channel entry to default channels.yml
 
@@ -2341,7 +2341,7 @@
 ## [2026-04-21] · `ddb3481`
 
 
-### 🔒 Security
+### Security
 
 - Wire short-session Discord alert + add ops/ DDoS runbooks
 
@@ -2350,11 +2350,11 @@
 ## [2026-04-20] · `b322900`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **auth**: Bypass Java auth for Bedrock/Floodgate players
 
-### 🔒 Security
+### Security
 
 - Bot/scanner hardening — short-session detection, IP auto-trust gate, Postgres session fix
 
@@ -2363,7 +2363,7 @@
 ## [2026-04-20] · `a998d1f`
 
 
-### 📚 Documentation
+### Documentation
 
 - Add web/web-config.yml reference + security hardening changelog
 
@@ -2372,7 +2372,7 @@
 ## [2026-04-18] · `7f36abc`
 
 
-### 🔒 Security
+### Security
 
 - AES-CBC key persistence, receiver secret auth, player name validation, session columns
 
@@ -2381,28 +2381,28 @@
 ## [2026-04-12] · `f52f78d`
 
 
-### ✨ Added
+### Added
 
 - **twitch**: IRC event handling, sub/cheer/raid rewards, key raffle gate
 - **web**: TwitchEventReceiver endpoint for Stream Panel integration
 - **essentials**: RTP command with world selector GUI
 
-### 🐛 Fixed
+### Fixed
 
 - **security**: FastLogin premium confirmation + auth hardening
 
-### 🔧 Maintenance
+### Maintenance
 
 - **data**: Item/machine/recipe YAML updates + plugin wiring
 
 ## [2026-03-24] · `cc57494`
 
 
-### ✨ Added
+### Added
 
 - **fastlogin**: Scaffolda módulo nexusprism-fastlogin com autenticação premium via ProtocolLib
 
-### 🐛 Fixed
+### Fixed
 
 - **mmo/segurança/encantamentos**: Corrige mensagens MMO, verificação premium e Auto Smelt
 - **lang**: Move mmo para nível raiz do YAML (estava aninhado em economy)
@@ -2411,7 +2411,7 @@
 - **fastlogin**: Injeta UUID via reflexão de campo (compatível Spigot e Paper)
 - **fastlogin**: Injeta UUID via PlayerProfile no Paper, reflexão de campo no Spigot
 
-### 🔧 Maintenance
+### Maintenance
 
 - Moved nested mmo block message to root
 
@@ -2420,13 +2420,13 @@
 ## [2026-03-24] · `94b05a7`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **items**: Adiciona _templates.yml com item_template base para data/items/
 - **data**: Corrige erros de inicialização do servidor
 - **items**: Corrige conflitos de CMD dos itens comprimidos (30000-30002)
 
-### 🔧 Maintenance
+### Maintenance
 
 - Correção de escape inválido '\$" para "$"
 
@@ -2434,7 +2434,7 @@
 
 ## [2026-03-24] · `39476a5`
 
-### ✨ Added
+### Added
 
 - **research**: Research tree system driven by `researches.yml` — entries have tier (BASIC/ADVANCED/INFINITY), parchment cost, dependencies, and unlocks
 - **research**: Research progress persisted in SQLite, MySQL, and YAML
@@ -2444,20 +2444,20 @@
 - **discord**: ConsoleLogHandler — forwards server console output to a Discord channel
 - **guide**: Category and tier icons for the guide are now YAML-driven via `gui_items.yml`; addon devs can register custom category icons without touching Java
 
-### 🔧 Maintenance
+### Maintenance
 
 - **config**: All data files restructured under `data/` hierarchy (`data/items/`, `data/machines/<tier>/`, `data/crafting/`, `data/smelting/`, `data/crafting/infinity_table/`)
 - **config**: Root-level `items.yml`, `machines.yml`, `recipes.yml` removed — superseded by `data/` structure
 - **recipes**: Machine recipes now defined inline inside the machine block under a `recipes:` key
 - **recipes**: `nexus:ITEM_ID` prefix now supported in all recipe YAML files for referencing custom items
 
-### 🐛 Fixed
+### Fixed
 
 - **storage**: Config keys renamed from `storage.*` to `database.*` to match `config.yml`
 - **storage**: MySQL < 8 migration (`ALTER TABLE ADD COLUMN`) no longer uses `IF NOT EXISTS` — catches error code 1060 instead
 - **research**: ResearchManager now reloads correctly on `/nexus reload`
 
-### ⚖️ Legal
+### Legal
 
 - License changed from MIT to proprietary All Rights Reserved
 
@@ -2466,7 +2466,7 @@
 ## [2026-03-22] · `7260628`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - **release**: Adicionar inputs version e changelist ao workflow_dispatch
 
@@ -2475,7 +2475,7 @@
 ## [2026-03-22] · `1a79a0f`
 
 
-### ✨ Added
+### Added
 
 - **tab,protections,essentials**: Animações nomeadas, ordenação por grupo, GUI de flags, homes dinâmico
 
@@ -2484,20 +2484,20 @@
 ## [2026-03-22] · `5b49358`
 
 
-### ✨ Added
+### Added
 
 - **discord,events**: GamePresence TYPE|text, Blood Moon chance, death/achievement embeds
 
-### 🐛 Fixed
+### Fixed
 
 - **enchantments**: Add nexusprism-core dep for LanguageManager
 - **tab**: Corrigido parâmetro ausente no construtor TabCommand
 
-### 📚 Documentation
+### Documentation
 
 - Atualização de changelog, configurações e placeholders (2026-03-22)
 
-### 🔧 Maintenance
+### Maintenance
 
 - Alteração Geral: LanguageManager integrado em todos os módulos
 
@@ -2506,14 +2506,14 @@
 ## [2026-03-21] · `83b864b`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Added server vote option to reset the MC server. Based on gnomomuitoloco ( on discord ) work
 
 ## [2026-03-20] · `e6356c5`
 
 
-### ✨ Added
+### Added
 
 - **discord,integrations**: Add panel control, server vote, and PAPI providers
 
@@ -2522,12 +2522,12 @@
 ## [2026-03-19] · `bb5ecb9`
 
 
-### ✨ Added
+### Added
 
 - **energy**: Expose energy API via EnergyProvider/EnergyRegistry
 - **addon-example**: Add EnergyRegistry usage example
 
-### 🐛 Fixed
+### Fixed
 
 - **economy**: Use public field def.id instead of nonexistent getId() in JobProviderImpl
 - **protections**: Use correct Region.getFlag(RegionFlag) and DuelManager API in ProtectionsProviderImpl
@@ -2539,7 +2539,7 @@
 ## [2026-03-19] · `1875bb0`
 
 
-### 🐛 Fixed
+### Fixed
 
 - **chat**: Use correct ChannelRegistry and ChatChannel method names in ChatProviderImpl
 
@@ -2548,7 +2548,7 @@
 ## [2026-03-19] · `55c634e`
 
 
-### ✨ Added
+### Added
 
 - **security**: UUID-based premium verification with persistent cache
 - **events**: Admin /isekai command with force-start and boss selection
@@ -2560,11 +2560,11 @@
 - **addon-example**: Add public template project with README and publish workflow
 - **api**: Add content loader, infinity recipe registry, and machine registrar interfaces
 
-### ♻️ Changed
+### Changed
 
 - Rename nexusslime → nexusprism across all layers
 
-### 🔧 Maintenance
+### Maintenance
 
 - Refactoring all references from nexusslime to nexusprism
 - Fixed notify job on dependabot-discord workflow. root cause: My brain cells forget to  add the dependabot secrets
@@ -2572,18 +2572,18 @@
 ## [2026-03-18] · `ca5db45`
 
 
-### ✨ Added
+### Added
 
 - **security**: Leveled mobs and mob stacker enhancements
 - **economy**: Jobs, shop, auction house, and player warps
 - **events**: Blood Moon, Sacrifice Arc, and Anime Boss system
 - **mmo**: Stats, skill trees, abilities, professions, and mana system
 
-### 🐛 Fixed
+### Fixed
 
 - **tab**: Correct TAB config defaults
 
-### 🔧 Maintenance
+### Maintenance
 
 - Added a fallback to prevent false positives on login / register
 - Register Events and MMO modules, rename plugin to NexusPrism
@@ -2591,7 +2591,7 @@
 ## [2026-03-16] · `cc4853a`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Added scoreboards and MOTD customizations  to TAB module
 - Added forge/neoforge to the watchlist, to prevent exploiters, higher timer for clear world and a check for players. If none was found then skips world clean
@@ -2599,7 +2599,7 @@
 ## [2026-03-10] · `a92e2ee`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Added jitpack support to API
 - update the jitpack.yml to force use of maven 3.9
@@ -2609,14 +2609,14 @@
 ## [2026-03-09] · `e5a7a7f`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - The authentication flow has been improved, now verifying the account type (premium or cracked) and the IPs associated with it. For first-time access, an administrator will need to grant trust to the IP..
 
 ## [2026-03-08] · `6676d8d`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - add holograms module, mod/ore detector, configurable antilag, and spawner upgrades.
 - Removed credit references ( not a p2w server btw )
@@ -2624,7 +2624,7 @@
 ## [2026-03-04] · `b9749a0`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Improved Auth Flow to also detect IP and blocks unrecognized ones
 - Wired new fixes for auth and security flows
@@ -2632,7 +2632,7 @@
 ## [2026-03-02] · `e5562d2`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Updated documentation files
 - Added SkinsRestorer support to premium accounts, cracked ones must use commands.
@@ -2641,14 +2641,14 @@
 ## [2026-03-01] · `f5f4ee5`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Changed auth flow to map-based
 
 ## [2026-02-28] · `bfc7f2f`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Bump actions/upload-artifact from 6 to 7 in the gha-major group
 - Improved Auth flow: _ Now it's session based, default time 2 hours
@@ -2656,7 +2656,7 @@
 ## [2026-02-27] · `4b773aa`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Added:
 - added changelog
@@ -2664,7 +2664,7 @@
 ## [2026-02-26] · `8d8020d`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Updated some files
 - Updated poms.xml of each module
@@ -2676,7 +2676,7 @@
 ## [2026-02-25] · `9b39ccd`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Fixed nuvotifier maven import download, by adding it locally
 - Create SECURITY.md
@@ -2684,21 +2684,21 @@
 - Forgot about the dependency
 - Votifier disabled on Nexus.....
 
-### 🔧 Maintenance
+### Maintenance
 
 - - Added emoji support to chat module; - Now it will be possible to mention someone between discord <-> minecraft, using their currently names on each. The mentioned user must be verified on the discord server to get notified. - Added lang keys to the new modules.
 
 ## [2026-02-24] · `6b1c020`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Bump org.postgresql:postgresql from 42.7.4 to 42.7.7
 
 ## [2026-02-23] · `93ac56c`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Added chat formatter and channel redirects
 - updated dependabot-discord workflow
@@ -2709,61 +2709,61 @@
 ## [2026-02-21] · `265156e`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Bump com.sk89q.worldguard:worldguard-bukkit
 
 ## [2026-02-11] · `7681a88`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Linked webstore with nexusslime-web module Improve even more discord module, allowing configurations through yml files.
 
 ## [2026-02-07] · `1600a94`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Bump the maven-major group across 1 directory with 2 updates
 
 ## [2026-02-04] · `7dc0811`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Discord API implementation
 
 ## [2026-01-28] · `955cfc5`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Discord integration testings
 
 ## [2026-01-20] · `fe77e92`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Update issue templates
 - ﻿# ItemYamlLoader: support named templates
 
-### 🔧 Maintenance
+### Maintenance
 
 - Avoid ProtocolLib download during build (optional at runtime)
 
 ## [2026-01-19] · `06bbb4b`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Updated workflows and added CONTRIBUTING.md
 
 ## [2026-01-18] · `7d5b8ab`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Updated .gitignore
 - Updated release.yml workflow
@@ -2771,11 +2771,11 @@
 ## [2026-01-17] · `3fcae81`
 
 
-### ✨ Added
+### Added
 
 - Implement tiered processing machines and Core Systems Infrastructure
 
-### 🔧 Maintenance
+### Maintenance
 
 - Created workflows for builds and release
 - Updated release.yml
@@ -2785,7 +2785,7 @@
 ## [2026-01-16] · `5771bc7`
 
 
-### 🔧 Maintenance
+### Maintenance
 
 - Initial Commit - Working Items Placeholders
 
@@ -2793,7 +2793,7 @@
 
 ## [2.0.0-BETA] — Initial Release
 
-### ✨ Added
+### Added
 
 - Complete rewrite as a **+25-module Maven multi-module project**
 - New `nexusprism-api` module providing a public API for addon developers

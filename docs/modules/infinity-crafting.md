@@ -1,6 +1,6 @@
 # Módulo Infinity Crafting
 
-> ⚠️ **Removido em 2026-08-06.** Esta página descrevia anteriormente um sistema de crafting
+> **Removido em 2026-08-06.** Esta página descrevia anteriormente um sistema de crafting
 > multiblock guiado por YAML (`RecipeManager`, receitas `infinity_table`, gate por
 > pesquisa/energia) que foi confirmado como **código morto** — não existe nenhum
 > `RecipeManager`, carregador de multiblock, ou código de carregamento de receitas em lugar

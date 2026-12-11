@@ -1,6 +1,6 @@
 # Referencia PlaceholderAPI
 
-> ⚠️ **Traducción desactualizada (marcada 2026-08-06).** Los placeholders de
+> **Traducción desactualizada (marcada 2026-08-06).** Los placeholders de
 > mochilas/máquinas/energía/investigación fueron eliminados de la versión en inglés (código
 > muerto). Revisar `reference/placeholders.md` (inglés) o `reference/placeholders.pt.md`
 > (portugués) para el contenido actualizado.
