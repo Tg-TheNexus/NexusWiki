@@ -1,6 +1,6 @@
 # Referencia de Permisos
 
-> ⚠️ **Traducción desactualizada (marcada 2026-08-06).** Las secciones `Research`,
+> **Traducción desactualizada (marcada 2026-08-06).** Las secciones `Research`,
 > `Machines` y `Backpacks` fueron eliminadas de la versión en inglés (código muerto). Revisar
 > `reference/permissions.md` (inglés) o `reference/permissions.pt.md` (portugués) para el
 > contenido actualizado.

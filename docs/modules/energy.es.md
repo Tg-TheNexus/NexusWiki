@@ -1,6 +1,6 @@
 # Módulo Energy
 
-> ⚠️ **Eliminado el 2026-08-06.** Este sistema fue confirmado como código muerto — no
+> **Eliminado el 2026-08-06.** Este sistema fue confirmado como código muerto — no
 > existe ningún `EnergyManager` en el código. Ver `modules/energy.md` (inglés) o
 > `modules/energy.pt.md` (portugués) para la nota de eliminación completa.
 

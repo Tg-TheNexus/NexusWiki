@@ -1,6 +1,6 @@
 # Módulo ME Storage
 
-> ⚠️ **Eliminado el 2026-08-06.** Este sistema fue confirmado como código muerto — nunca
+> **Eliminado el 2026-08-06.** Este sistema fue confirmado como código muerto — nunca
 > conectado a ningún listener o comando. Ver `modules/ae.md` (inglés) o `modules/ae.pt.md`
 > (portugués) para la nota de eliminación completa.
 

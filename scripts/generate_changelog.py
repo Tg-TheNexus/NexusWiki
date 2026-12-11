@@ -57,20 +57,20 @@ from pathlib import Path
 # ─── Commit type → (icon, English label) ──────────────────────────────────────
 
 TYPE_MAP = {
-    'feat':     ('✨', 'Added'),
-    'feature':  ('✨', 'Added'),
-    'fix':      ('🐛', 'Fixed'),
-    'bugfix':   ('🐛', 'Fixed'),
-    'perf':     ('⚡', 'Performance'),
-    'refactor': ('♻️', 'Changed'),
-    'docs':     ('📚', 'Documentation'),
-    'chore':    ('🔧', 'Maintenance'),
-    'build':    ('🔧', 'Maintenance'),
-    'ci':       ('🔧', 'Maintenance'),
-    'security': ('🔒', 'Security'),
+    'feat':     ('', 'Added'),
+    'feature':  ('', 'Added'),
+    'fix':      ('', 'Fixed'),
+    'bugfix':   ('', 'Fixed'),
+    'perf':     ('', 'Performance'),
+    'refactor': ('', 'Changed'),
+    'docs':     ('', 'Documentation'),
+    'chore':    ('', 'Maintenance'),
+    'build':    ('', 'Maintenance'),
+    'ci':       ('', 'Maintenance'),
+    'security': ('', 'Security'),
     'revert':   ('⏪', 'Reverted'),
-    'style':    ('🎨', 'Style'),
-    'test':     ('🧪', 'Tests'),
+    'style':    ('', 'Style'),
+    'test':     ('', 'Tests'),
 }
 
 # Per-language labels for section headings and breaking-changes header.
@@ -79,55 +79,55 @@ TYPE_MAP = {
 SECTION_LABELS: dict[str, dict[str, tuple[str, str]]] = {
     # commit-type → (icon, label)  per language
     'en': {
-        'feat':     ('✨', 'Added'),
-        'feature':  ('✨', 'Added'),
-        'fix':      ('🐛', 'Fixed'),
-        'bugfix':   ('🐛', 'Fixed'),
-        'perf':     ('⚡', 'Performance'),
-        'refactor': ('♻️', 'Changed'),
-        'docs':     ('📚', 'Documentation'),
-        'chore':    ('🔧', 'Maintenance'),
-        'build':    ('🔧', 'Maintenance'),
-        'ci':       ('🔧', 'Maintenance'),
-        'security': ('🔒', 'Security'),
+        'feat':     ('', 'Added'),
+        'feature':  ('', 'Added'),
+        'fix':      ('', 'Fixed'),
+        'bugfix':   ('', 'Fixed'),
+        'perf':     ('', 'Performance'),
+        'refactor': ('', 'Changed'),
+        'docs':     ('', 'Documentation'),
+        'chore':    ('', 'Maintenance'),
+        'build':    ('', 'Maintenance'),
+        'ci':       ('', 'Maintenance'),
+        'security': ('', 'Security'),
         'revert':   ('⏪', 'Reverted'),
-        'style':    ('🎨', 'Style'),
-        'test':     ('🧪', 'Tests'),
-        'breaking': ('💥', 'Breaking Changes'),
+        'style':    ('', 'Style'),
+        'test':     ('', 'Tests'),
+        'breaking': ('', 'Breaking Changes'),
     },
     'pt': {
-        'feat':     ('✨', 'Adicionado'),
-        'feature':  ('✨', 'Adicionado'),
-        'fix':      ('🐛', 'Corrigido'),
-        'bugfix':   ('🐛', 'Corrigido'),
-        'perf':     ('⚡', 'Desempenho'),
-        'refactor': ('♻️', 'Alterado'),
-        'docs':     ('📚', 'Documentação'),
-        'chore':    ('🔧', 'Manutenção'),
-        'build':    ('🔧', 'Manutenção'),
-        'ci':       ('🔧', 'Manutenção'),
-        'security': ('🔒', 'Segurança'),
+        'feat':     ('', 'Adicionado'),
+        'feature':  ('', 'Adicionado'),
+        'fix':      ('', 'Corrigido'),
+        'bugfix':   ('', 'Corrigido'),
+        'perf':     ('', 'Desempenho'),
+        'refactor': ('', 'Alterado'),
+        'docs':     ('', 'Documentação'),
+        'chore':    ('', 'Manutenção'),
+        'build':    ('', 'Manutenção'),
+        'ci':       ('', 'Manutenção'),
+        'security': ('', 'Segurança'),
         'revert':   ('⏪', 'Revertido'),
-        'style':    ('🎨', 'Estilo'),
-        'test':     ('🧪', 'Testes'),
-        'breaking': ('💥', 'Mudanças Críticas'),
+        'style':    ('', 'Estilo'),
+        'test':     ('', 'Testes'),
+        'breaking': ('', 'Mudanças Críticas'),
     },
     'es': {
-        'feat':     ('✨', 'Añadido'),
-        'feature':  ('✨', 'Añadido'),
-        'fix':      ('🐛', 'Corregido'),
-        'bugfix':   ('🐛', 'Corregido'),
-        'perf':     ('⚡', 'Rendimiento'),
-        'refactor': ('♻️', 'Modificado'),
-        'docs':     ('📚', 'Documentación'),
-        'chore':    ('🔧', 'Mantenimiento'),
-        'build':    ('🔧', 'Mantenimiento'),
-        'ci':       ('🔧', 'Mantenimiento'),
-        'security': ('🔒', 'Seguridad'),
+        'feat':     ('', 'Añadido'),
+        'feature':  ('', 'Añadido'),
+        'fix':      ('', 'Corregido'),
+        'bugfix':   ('', 'Corregido'),
+        'perf':     ('', 'Rendimiento'),
+        'refactor': ('', 'Modificado'),
+        'docs':     ('', 'Documentación'),
+        'chore':    ('', 'Mantenimiento'),
+        'build':    ('', 'Mantenimiento'),
+        'ci':       ('', 'Mantenimiento'),
+        'security': ('', 'Seguridad'),
         'revert':   ('⏪', 'Revertido'),
-        'style':    ('🎨', 'Estilo'),
-        'test':     ('🧪', 'Tests'),
-        'breaking': ('💥', 'Cambios Críticos'),
+        'style':    ('', 'Estilo'),
+        'test':     ('', 'Tests'),
+        'breaking': ('', 'Cambios Críticos'),
     },
 }
 
@@ -138,7 +138,7 @@ TYPE_ORDER = [
     'chore', 'build', 'ci', 'revert', 'style', 'test',
 ]
 
-BREAKING_ICON, BREAKING_LABEL = '💥', 'Breaking Changes'
+BREAKING_ICON, BREAKING_LABEL = '', 'Breaking Changes'
 
 # SHA state file stored inside wiki docs/
 SHA_FILE = '.changelog_sha'
@@ -300,16 +300,16 @@ def render_date_block(date: str, sha: str, type_groups: dict[str, list],
     for key in TYPE_ORDER:
         if key in type_groups:
             seen.add(key)
-            icon, label = labels.get(key, fallback_en.get(key, ('🔧', 'Maintenance')))
-            lines.append(f'\n### {icon} {label}\n')
+            icon, label = labels.get(key, fallback_en.get(key, ('', 'Maintenance')))
+            lines.append(f'\n### {label}\n')
             for c in type_groups[key]:
                 lines.append(render_item(c))
 
     # Any type not covered by TYPE_ORDER
     for key, entries in type_groups.items():
         if key not in seen:
-            icon, label = labels.get(key, fallback_en.get(key, ('🔧', 'Maintenance')))
-            lines.append(f'\n### {icon} {label}\n')
+            icon, label = labels.get(key, fallback_en.get(key, ('', 'Maintenance')))
+            lines.append(f'\n### {label}\n')
             for c in entries:
                 lines.append(render_item(c))
 

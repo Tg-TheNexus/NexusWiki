@@ -2,7 +2,7 @@
 
 *Last updated: 2026-03-22*
 
-> ⚠️ **Partially outdated (flagged 2026-08-06, not yet rewritten).** The `Backpacks`,
+> **Partially outdated (flagged 2026-08-06, not yet rewritten).** The `Backpacks`,
 > `Energy networks`, `Item registry`, and `ResearchManager` sections below describe an API
 > (`NexusPrismAPI.get().getService(...)`, `BackpackRegistry`, `EnergyRegistry`, `ItemRegistry`)
 > that was **confirmed to never actually exist in the codebase** — no such service is

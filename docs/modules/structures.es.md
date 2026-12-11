@@ -1,6 +1,6 @@
 # Módulo Structures
 
-> ⚠️ **Traducción desactualizada (marcada 2026-08-06).** El sistema de tablas de botín en
+> **Traducción desactualizada (marcada 2026-08-06).** El sistema de tablas de botín en
 > YAML descrito abajo fue eliminado (código muerto) — el módulo ahora solo expone un hook
 > `StructureProvider` para addons. Revisar `modules/structures.md` (inglés) o
 > `modules/structures.pt.md` (portugués) para el contenido actualizado.

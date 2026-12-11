@@ -1,6 +1,6 @@
 # Módulos
 
-> ⚠️ **Traducción desactualizada (marcada 2026-08-06).** Las filas de Core, Infinity
+> **Traducción desactualizada (marcada 2026-08-06).** Las filas de Core, Infinity
 > Crafting, ME Storage y Energy fueron actualizadas en la versión en inglés (código muerto
 > eliminado). Revisar `modules/index.md` (inglés) o `modules/index.pt.md` (portugués).
 

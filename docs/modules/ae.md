@@ -1,6 +1,6 @@
 # Módulo ME Storage
 
-> ⚠️ **Removido em 2026-08-06.** Esta página descrevia anteriormente um sistema de
+> **Removido em 2026-08-06.** Esta página descrevia anteriormente um sistema de
 > armazenamento em rede no estilo Applied Energistics (gerenciador de addon `NetworkStorage`:
 > ME Controller/cabos/drives/terminais/células de armazenamento) que foi confirmado como
 > **código morto** — nunca conectado a nenhum listener ou comando, sem nenhum chamador real
