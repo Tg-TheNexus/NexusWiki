@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-12] · `15a8b93`
+
+
+### Corrigido
+
+- **custommobs**: Rigs for the section-grouped Ancient hulls (#197)
+
+---
+
 ## [2026-12-10] · `cb00d99`
 
 
