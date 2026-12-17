@@ -34,3 +34,9 @@
 /* Small green detail: success admonitions and inline checks */
 .md-typeset .admonition.success, .md-typeset details.success { border-color: var(--nx-green-500); }
 .md-typeset .success > .admonition-title::before, .md-typeset .success > summary::before { background-color: var(--nx-green-500); }
+
+/* site polish 2026-12-17 */
+.md-typeset code, .md-typeset pre { font-variant-numeric: slashed-zero; font-feature-settings: "zero" 1; }
+.md-typeset blockquote { hanging-punctuation: first; }
+.md-typeset .md-button { white-space: nowrap; }
+.md-typeset small, .md-footer-meta { font-size: max(0.875rem, 1em); }

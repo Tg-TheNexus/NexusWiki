@@ -8,6 +8,7 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   font:
     text: Bricolage Grotesque
   logo: assets/logo.png
@@ -149,6 +150,8 @@ markdown_extensions:
   - md_in_html
   - toc:
       permalink: true
+
+copyright: <a href="https://nexusheim.com/privacidade/">Privacidade</a> · <a href="https://nexusheim.com/termos/">Termos</a> · Not affiliated with Mojang AB.
 
 extra:
   social:
