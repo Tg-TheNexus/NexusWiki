@@ -40,3 +40,10 @@
 .md-typeset blockquote { hanging-punctuation: first; }
 .md-typeset .md-button { white-space: nowrap; }
 .md-typeset small, .md-footer-meta { font-size: max(0.875rem, 1em); }
+
+/* Best-practices pass (2026-12-17) */
+.md-typeset code, .md-typeset pre, .md-typeset kbd { font-variant-numeric: slashed-zero; } /* zero with a bar */
+.md-typeset blockquote { hanging-punctuation: first; }
+.md-typeset h1, .md-typeset h2, .md-typeset h3 { text-wrap: balance; }
+.md-typeset p, .md-typeset li { text-wrap: pretty; }
+.md-typeset table:not([class]) { box-shadow: 0 1px 3px rgba(8, 6, 28, 0.16); } /* shadow keeps the ink hue */

@@ -202,4 +202,9 @@ nav:
 
 extra_css:
   - stylesheets/nexus-tokens.css
+  - stylesheets/nexus-micro.css
   - stylesheets/nexus.css
+
+extra_javascript:
+  - javascripts/nexus-micro.js
+  - javascripts/wiki-micro.js
