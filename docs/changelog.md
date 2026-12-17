@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-17] · `f42b347`
+
+
+### Adicionado
+
+- **core**: TextFormatter and TabAnimationRegistry moved to core (#198)
+
+---
+
 ## [2026-12-12] · `15a8b93`
 
 
