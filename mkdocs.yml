@@ -9,8 +9,7 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   custom_dir: overrides
-  font:
-    text: Bricolage Grotesque
+  font: false # fonts are self-hosted (stylesheets/nexus-fonts.css); Material would load Google Fonts
   logo: assets/logo.png
   favicon: assets/favicon.png
   palette:
@@ -201,6 +200,7 @@ nav:
   - Histórico: changelog.md
 
 extra_css:
+  - stylesheets/nexus-fonts.css
   - stylesheets/nexus-tokens.css
   - stylesheets/nexus-micro.css
   - stylesheets/nexus.css
