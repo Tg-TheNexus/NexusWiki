@@ -8,8 +8,8 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
-  font:
-    text: Bricolage Grotesque
+  custom_dir: overrides
+  font: false # fonts are self-hosted (stylesheets/nexus-fonts.css); Material would load Google Fonts
   logo: assets/logo.png
   favicon: assets/favicon.png
   palette:
@@ -150,6 +150,8 @@ markdown_extensions:
   - toc:
       permalink: true
 
+copyright: <a href="https://nexusheim.com/privacidade/">Privacidade</a> · <a href="https://nexusheim.com/termos/">Termos</a> · <a href="https://nexusheim.com/cookies/">Cookies</a> · Não afiliado à Mojang AB.
+
 extra:
   social:
     - icon: fontawesome/brands/github
@@ -198,5 +200,11 @@ nav:
   - Histórico: changelog.md
 
 extra_css:
+  - stylesheets/nexus-fonts.css
   - stylesheets/nexus-tokens.css
+  - stylesheets/nexus-micro.css
   - stylesheets/nexus.css
+
+extra_javascript:
+  - javascripts/nexus-micro.js
+  - javascripts/wiki-micro.js
