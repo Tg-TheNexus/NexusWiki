@@ -1,0 +1,195 @@
+/* nexus-micro.css: shared microinteractions for the Nexus sites. Source of truth: nexus-brand/dist. Sites carry a copy.
+   Everything is opt-in through data-nx-* attributes (see nexus-micro.js) and uses only transform and opacity, so it
+   stays at the display's frame rate. prefers-reduced-motion turns all movement off at the bottom of this file. */
+
+:root {
+  --nx-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --nx-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Press feedback: zero specificity, so any site rule for transform wins. */
+:where(button, .btn, [role="button"]):not(:disabled, [aria-disabled="true"]):active {
+  transform: scale(0.97);
+}
+:where(button, .btn, [role="button"]) {
+  transition-property: transform, background-color, border-color, color, box-shadow, opacity;
+  transition-duration: 0.18s;
+  transition-timing-function: var(--nx-ease-out);
+}
+
+/* Reveal on scroll: only hidden when the script runs, siblings enter in a short stagger. */
+.nx-js [data-nx-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.5s var(--nx-ease-out), transform 0.5s var(--nx-ease-out);
+  transition-delay: calc(var(--nx-i, 0) * 55ms);
+}
+.nx-js [data-nx-reveal].nx-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Lift: cards that respond to the pointer. The shadow keeps the background hue (the brand ink), never pure black. */
+@media (hover: hover) {
+  [data-nx-lift] {
+    transition: transform 0.25s var(--nx-ease-out), box-shadow 0.25s var(--nx-ease-out), border-color 0.25s;
+  }
+  [data-nx-lift]:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--nx-shadow, 0 10px 40px rgba(5, 5, 20, 0.55));
+  }
+}
+
+/* Magnetic: moves toward the cursor (the script sets --nx-mx / --nx-my). */
+[data-nx-magnetic] {
+  transform: translate(var(--nx-mx, 0), var(--nx-my, 0));
+  transition: transform 0.3s var(--nx-ease-out);
+}
+
+/* Check that draws the circle first and then the tick. */
+.nx-check {
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.4em;
+  vertical-align: -0.17em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.nx-check circle {
+  stroke-dasharray: 57;
+  stroke-dashoffset: 57;
+  animation: nx-draw 0.34s var(--nx-ease-out) forwards;
+}
+.nx-check path {
+  stroke-dasharray: 16;
+  stroke-dashoffset: 16;
+  animation: nx-draw 0.26s var(--nx-ease-out) 0.3s forwards;
+}
+@keyframes nx-draw {
+  to { stroke-dashoffset: 0; }
+}
+
+/* Button that turns into a progress bar and goes back. */
+[data-nx-progress] {
+  position: relative;
+  overflow: hidden;
+}
+[data-nx-progress].nx-busy::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: currentColor;
+  opacity: 0.6;
+  transform-origin: left;
+  animation: nx-progress var(--nx-progress-ms, 1800ms) cubic-bezier(0.3, 0.7, 0.4, 1) forwards;
+  pointer-events: none;
+}
+@keyframes nx-progress {
+  0% { transform: scaleX(0); opacity: 0.6; }
+  85% { transform: scaleX(1); opacity: 0.6; }
+  100% { transform: scaleX(1); opacity: 0; }
+}
+
+/* Odometer: each digit is a column that rolls to its value. */
+.nx-odo {
+  display: inline-flex;
+  font-variant-numeric: tabular-nums;
+  vertical-align: bottom;
+}
+.nx-odo-c {
+  display: inline-block;
+  height: 1em;
+  line-height: 1;
+  overflow: hidden;
+}
+.nx-odo-s {
+  display: block;
+  transform: translateY(0);
+  transition: transform 0.9s var(--nx-ease-out);
+  transition-delay: calc(var(--nx-p, 0) * 50ms);
+}
+.nx-odo.nx-still .nx-odo-s {
+  transition: none;
+}
+.nx-odo.nx-go .nx-odo-s {
+  transform: translateY(calc(var(--nx-d, 0) * -1em));
+}
+.nx-odo-s > span {
+  display: block;
+  height: 1em;
+  line-height: 1;
+}
+.nx-odo-t {
+  display: inline-block;
+  line-height: 1;
+}
+
+/* Shimmer skeleton: the placeholder and the content share the box, the content fades in over it. */
+.nx-skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--nx-surface-2, #2a2a52);
+  border-radius: var(--nx-radius-sm, 8px);
+  color: transparent;
+}
+.nx-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    transparent 20%,
+    rgba(169, 139, 255, 0.05) 32%,
+    rgba(169, 139, 255, 0.13) 50%,
+    rgba(169, 139, 255, 0.05) 68%,
+    transparent 80%
+  );
+  transform: translateX(-100%);
+  animation: nx-shimmer 1.4s linear infinite;
+}
+@keyframes nx-shimmer {
+  to { transform: translateX(100%); }
+}
+.nx-fade-in {
+  animation: nx-fade-in 0.4s var(--nx-ease-out) both;
+}
+@keyframes nx-fade-in {
+  from { opacity: 0; }
+}
+
+/* Theme wipe: the new theme grows as a circle from the toggle (View Transitions API). */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 2; }
+
+/* Popover / menu that grows from the control that opened it. Overlapping children fade with the group, not one by one. */
+[data-nx-grow] {
+  transform-origin: var(--nx-origin, top left);
+  animation: nx-grow 0.22s var(--nx-ease-out) both;
+}
+@keyframes nx-grow {
+  from { opacity: 0; transform: scale(0.94); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(button, .btn, [role="button"]):active { transform: none; }
+  .nx-js [data-nx-reveal] { opacity: 1; transform: none; transition: none; }
+  [data-nx-lift]:hover { transform: none; }
+  [data-nx-magnetic] { transform: none; }
+  .nx-check circle, .nx-check path { animation: none; stroke-dashoffset: 0; }
+  [data-nx-progress].nx-busy::after { animation: none; transform: scaleX(1); opacity: 0.4; }
+  .nx-skeleton::after { animation: none; }
+  .nx-fade-in, [data-nx-grow] { animation: none; }
+  .nx-odo-s { transition: none; }
+}
