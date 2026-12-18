@@ -150,7 +150,7 @@ markdown_extensions:
   - toc:
       permalink: true
 
-copyright: <a href="https://nexusheim.com/privacidade/">Privacidade</a> · <a href="https://nexusheim.com/termos/">Termos</a> · <a href="https://nexusheim.com/cookies/">Cookies</a> · Not affiliated with Mojang AB.
+copyright: <a href="https://nexusheim.com/privacidade/">Privacidade</a> · <a href="https://nexusheim.com/termos/">Termos</a> · <a href="https://nexusheim.com/cookies/">Cookies</a> · Não afiliado à Mojang AB.
 
 extra:
   social:
