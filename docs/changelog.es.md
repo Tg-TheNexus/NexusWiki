@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-22] · `2af091b`
+
+
+### Añadido
+
+- Model puppets, resource pack auto-update, title in chat (#199)
+
+---
+
 ## [2026-12-18] · `599772f`
 
 
