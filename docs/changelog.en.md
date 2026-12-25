@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] · `30573aa`
+
+
+### Added
+
+- Item loss fixes, in-game editors, single mana API and ability effects (#202)
+
+---
+
 ## [2026-12-25] · `9926ce9`
 
 
