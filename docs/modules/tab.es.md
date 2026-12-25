@@ -67,7 +67,7 @@ scoreboard:
     - "&7Dinero: &a$%nexusprism_money%"
     - "&7Clan: &b%nexusprism_clan_name%"
     - ""
-    - "&enexusprism.blazebr.com"
+    - "&ejogar.nexusheim.com"
     - ""
 
 motd:
