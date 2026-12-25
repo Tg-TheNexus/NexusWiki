@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] · `e5702bc`
+
+
+### Adicionado
+
+- **api**: Cinematics API for plugins that play cutscenes (#204)
+
+---
+
 ## [2026-12-25] · `68eee42`
 
 
