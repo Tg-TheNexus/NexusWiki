@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] · `a56cf40`
+
+
+### Corrigido
+
+- **plugin**: Check the permission of /nexusprism subcommands handled by an addon (#205)
+
+---
+
 ## [2026-12-25] · `e5702bc`
 
 
