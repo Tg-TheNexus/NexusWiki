@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] · `2966eba`
+
+
+### Añadido
+
+- **custommobs**: Own boss brain, plantable standard and rig view (#200)
+
+---
+
 ## [2026-12-22] · `2af091b`
 
 
