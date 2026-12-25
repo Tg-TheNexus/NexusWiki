@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] · `68eee42`
+
+
+### Corregido
+
+- Never copy a dead player's items (#203)
+
+---
+
 ## [2026-12-25] · `30573aa`
 
 
