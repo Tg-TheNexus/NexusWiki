@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] · `9926ce9`
+
+
+### Añadido
+
+- **custommobs**: Part-built rig for dyaleon_restored (#201)
+
+---
+
 ## [2026-12-25] · `2966eba`
 
 
