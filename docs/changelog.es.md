@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] · `2182f8a`
+
+
+### Añadido
+
+- Safer clans, invsee, duels and quests from the settings audit (#206)
+
+---
+
 ## [2026-12-25] · `a56cf40`
 
 
