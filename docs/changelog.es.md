@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-26] · `0334246`
+
+
+### Añadido
+
+- **bosses**: Bedrock view of bosses, and bosses left alone by the mob systems (#210)
+
+---
+
 ## [2026-12-26] · `4e0c2a5`
 
 
