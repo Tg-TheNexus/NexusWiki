@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-26] · `9e48bb8`
+
+
+### Añadido
+
+- **custommobs**: Build and undo the Suaranhav arena with a command (#212)
+
+---
+
 ## [2026-12-26] · `cb41102`
 
 
