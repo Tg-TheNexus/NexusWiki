@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-26] · `c9898c3`
+
+
+### Fixed
+
+- **custommobs**: Arena undo survives a changed palette, no fall after an undo (#213)
+
+---
+
 ## [2026-12-26] · `9e48bb8`
 
 
