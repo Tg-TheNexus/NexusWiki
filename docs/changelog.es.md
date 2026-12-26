@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-26] · `4e0c2a5`
+
+
+### Añadido
+
+- **custommobs**: Health bars and new titles for the twelve Ancients (#209)
+
+---
+
 ## [2026-12-26] · `fb7b4bc`
 
 
