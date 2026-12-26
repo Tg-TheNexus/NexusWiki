@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] · `86bdd84`
+
+
+### Breaking Changes
+
+- **events**: Blood Moons bring group Challenge fights with rewards (#207)
+
+---
+
 ## [2026-12-25] · `2182f8a`
 
 
