@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-26] · `7215d18`
+
+
+### Added
+
+- **custommobs**: Corrupted Ancients rebuilt from their sheets, Dyaleon throws his war banner (#214)
+
+---
+
 ## [2026-12-26] · `c9898c3`
 
 
