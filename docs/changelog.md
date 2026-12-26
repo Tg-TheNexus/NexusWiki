@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-26] · `cb41102`
+
+
+### Corrigido
+
+- **bosses**: Drop old stacker data from bosses, one hit per piercing shot (#211)
+
+---
+
 ## [2026-12-26] · `0334246`
 
 
