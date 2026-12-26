@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-26] · `fb7b4bc`
+
+
+### Adicionado
+
+- **custommobs**: Part-built Suaranhav, Dyaleon and Kurogar bend forwards (#208)
+
+---
+
 ## [2026-12-25] · `86bdd84`
 
 
