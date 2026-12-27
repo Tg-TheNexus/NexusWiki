@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-27] · `4da0810`
+
+
+### Added
+
+- **bosses**: Defeat scene for the Ancients and rebuilt Restored Dyaleon (#216)
+
+---
+
 ## [2026-12-27] · `1a52cc0`
 
 
