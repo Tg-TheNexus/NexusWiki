@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-27] · `1a52cc0`
+
+
+### Adicionado
+
+- **custommobs**: Rigs for the rebuilt Restored Ancients (#215)
+
+---
+
 ## [2026-12-26] · `7215d18`
 
 
