@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-28] · `9297957`
+
+
+### Corregido
+
+- Kit waits, saved nicknames, clan limit, area mining protections and safe money commands (#218)
+
+---
+
 ## [2026-12-28] · `2bbf12c`
 
 
