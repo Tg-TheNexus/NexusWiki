@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-28] · `2bbf12c`
+
+
+### Added
+
+- Working clan upgrades and bank, real shop stock, no paid kits, boss hit heights (#217)
+
+---
+
 ## [2026-12-27] · `4da0810`
 
 
