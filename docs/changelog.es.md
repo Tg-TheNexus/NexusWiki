@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-29] · `2a9e7d5`
+
+
+### Corregido
+
+- **rng, traits**: Lucky blocks and bonus drops wait for the protections (#220)
+
+---
+
 ## [2026-12-29] · `e2f563e`
 
 
