@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-29] · `e2f563e`
+
+
+### Added
+
+- No paid advantages, iron tools kit, safe rewards and per-click area pay (#219)
+
+---
+
 ## [2026-12-28] · `9297957`
 
 
