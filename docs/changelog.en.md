@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-29] · `253c363`
+
+
+### Fixed
+
+- Smelting, store orders, clan claims, lucky blocks and the Reunion tag (#221)
+
+---
+
 ## [2026-12-29] · `2a9e7d5`
 
 
