@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-30] · `6893fa1`
+
+
+### Added
+
+- Boss dungeons, own Challenge arena and testing mode (#226)
+
+---
+
 ## [2026-12-30] · `2c73d81`
 
 
