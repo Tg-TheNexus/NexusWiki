@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-29] · `277ff80`
+
+
+### Corregido
+
+- No bonus for placing and breaking, safe store failures, lasting lucky blocks (#222)
+
+---
+
 ## [2026-12-29] · `253c363`
 
 
