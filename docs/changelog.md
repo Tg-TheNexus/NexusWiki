@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-29] · `3d1609c`
+
+
+### Corrigido
+
+- A block a player placed is not paid as work (#224)
+
+---
+
 ## [2026-12-29] · `288fd4d`
 
 
