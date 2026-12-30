@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-30] · `2c73d81`
+
+
+### Añadido
+
+- **commands**: Own commands under /np, sorted completion, coloured console start, item names on shop signs (#225)
+
+---
+
 ## [2026-12-29] · `3d1609c`
 
 
