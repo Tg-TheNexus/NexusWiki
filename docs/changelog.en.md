@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-29] · `288fd4d`
+
+
+### Fixed
+
+- Unripe crops pay nothing, nether_prospector works on nether ores (#223)
+
+---
+
 ## [2026-12-29] · `277ff80`
 
 
