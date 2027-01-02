@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `12ea6e8`
+
+
+### Added
+
+- **hud**: Burning hearts, mana crystals and mana damage (#231)
+
+---
+
 ## [2027-01-01] · `2f87229`
 
 
