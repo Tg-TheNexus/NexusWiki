@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `ef864e9`
+
+
+### Mantenimiento
+
+- **release**: Name the release NexusPrism and keep the version internal (#244)
+
+---
+
 ## [2027-01-02] · `33ac415`
 
 
