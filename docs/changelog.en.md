@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `cbf5d8f`
+
+
+### Added
+
+- **hud**: Hearts change colour for each 20 health (#232)
+
+---
+
 ## [2027-01-02] · `12ea6e8`
 
 
