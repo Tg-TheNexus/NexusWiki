@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `fc5a6f6`
+
+
+### Añadido
+
+- **dungeons**: Floors with architecture, 3 to 7 by the boss (#245)
+
+---
+
 ## [2027-01-02] · `ef864e9`
 
 
