@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `2d59d14`
+
+
+### Fixed
+
+- **quests**: A deepslate ore placed by a player does not count (#239)
+
+---
+
 ## [2027-01-02] · `a4df0aa`
 
 
