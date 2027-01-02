@@ -5,6 +5,19 @@
 
 ---
 
+## [2027-01-01] · `2f87229`
+
+
+### Añadido
+
+- Bigger boss dungeons with rescues and phases, health and mana bars, translated broadcasts (#230)
+
+### Mantenimiento
+
+- **deps**: Bump org.xerial:sqlite-jdbc from 3.54.1.0 to 3.55.0.0 in the maven-minor group (#229)
+
+---
+
 ## [2026-12-30] · `6893fa1`
 
 
