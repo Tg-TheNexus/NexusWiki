@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `e9d6d03`
+
+
+### Adicionado
+
+- **vfx**: Layered effects on by default (#241)
+
+---
+
 ## [2027-01-02] · `7b55223`
 
 
