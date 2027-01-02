@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `a4df0aa`
+
+
+### Adicionado
+
+- **quests**: NPCs with a chain of quests, staged dialogue and a body by config (#238)
+
+---
+
 ## [2027-01-02] · `8fa26c0`
 
 
