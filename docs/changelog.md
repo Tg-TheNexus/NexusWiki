@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `7b55223`
+
+
+### Corrigido
+
+- **quests**: Honest counts, repeatable quests come back, pages in the world lists (#240)
+
+---
+
 ## [2027-01-02] · `2d59d14`
 
 
