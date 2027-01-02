@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `e79b8aa`
+
+
+### Fixed
+
+- **essentials**: Pages in the titles screen (#234)
+
+---
+
 ## [2027-01-02] · `f1e3109`
 
 
