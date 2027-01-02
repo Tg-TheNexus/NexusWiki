@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `f1e3109`
+
+
+### Added
+
+- **hud**: Air bubbles burst in six frames (#233)
+
+---
+
 ## [2027-01-02] · `cbf5d8f`
 
 
