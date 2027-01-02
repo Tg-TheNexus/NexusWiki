@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `8fa26c0`
+
+
+### Adicionado
+
+- **quests**: Daily quests by level band, from lists and a reserve in config (#237)
+
+---
+
 ## [2027-01-02] · `afcccb4`
 
 
