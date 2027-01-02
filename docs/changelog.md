@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `79d6eb8`
+
+
+### Adicionado
+
+- **quests**: Doran wanders from village to village with his shelter (#242)
+
+---
+
 ## [2027-01-02] · `e9d6d03`
 
 
