@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `ac23cde`
+
+
+### Adicionado
+
+- **mmo**: Shortcuts for menus and abilities, and the full command list (#235)
+
+---
+
 ## [2027-01-02] · `e79b8aa`
 
 
