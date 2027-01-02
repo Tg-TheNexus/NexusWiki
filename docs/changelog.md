@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `afcccb4`
+
+
+### Adicionado
+
+- **quests**: Journal tabs, dungeon objective, and three objectives that were never counted (#236)
+
+---
+
 ## [2027-01-02] · `ac23cde`
 
 
