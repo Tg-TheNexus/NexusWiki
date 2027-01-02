@@ -5,6 +5,15 @@
 
 ---
 
+## [2027-01-02] · `33ac415`
+
+
+### Added
+
+- **essentials**: Titles and tags are two things (#243)
+
+---
+
 ## [2027-01-02] · `79d6eb8`
 
 
